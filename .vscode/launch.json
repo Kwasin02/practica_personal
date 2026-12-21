@@ -1,0 +1,132 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ejercicio2",
+            "request": "launch",
+            "mainClass": "Arrays.ejercicio2",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio1",
+            "request": "launch",
+            "mainClass": "Arrays.ejercicio1",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "bucleforeach",
+            "request": "launch",
+            "mainClass": "Arrays.bucleforeach",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "arrays1",
+            "request": "launch",
+            "mainClass": "arrays1",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "Ejercicio20",
+            "request": "launch",
+            "mainClass": "Ejercicios_condicionales.Ejercicio20",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio19",
+            "request": "launch",
+            "mainClass": "Ejercicios_condicionales.ejercicio19",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio17",
+            "request": "launch",
+            "mainClass": "ejercicio17",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "Ejercicio_16",
+            "request": "launch",
+            "mainClass": "Ejercicios_condicionales.Ejercicio_16",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio16",
+            "request": "launch",
+            "mainClass": "ejercicio16",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "ejercicio15",
+            "request": "launch",
+            "mainClass": "ejercicio15",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "prueba",
+            "request": "launch",
+            "mainClass": "prueba",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "proyecto",
+            "request": "launch",
+            "mainClass": "proyecto",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "tutorial",
+            "request": "launch",
+            "mainClass": "tutorial",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "tutorial",
+            "request": "launch",
+            "mainClass": "Java.tutorial",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Programacion_d432b9f4"
+        },
+        {
+            "args": [
+                "--extensionDevelopmentPath=${workspaceFolder}"
+            ],
+            "name": "Launch Extension",
+            "outFiles": [
+                "${workspaceFolder}/out/**/*.js"
+            ],
+            "preLaunchTask": "npm",
+            "request": "launch",
+            "type": "extensionHost"
+        },
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Launch Chrome against localhost",
+            "url": "C:/Users/admin/Desktop/Programacion/UNIVERSIDAD TEO/FRONT_END/parte.html",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

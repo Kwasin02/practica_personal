@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuidado de Mascotas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+         <img src="modern-animal.jpg" alt="Logo" class="logo">
+        <h1>Cuidado Profesional de Mascotas</h1>
+        <p>Servicios de paseo, baño, guardería y más</p>
+    </header>
+
+    <section class="hero">
+        <img src="https://images.unsplash.com/photo-1558944351-c9e6f0904e9b" alt="Perro feliz">
+    </section>
+
+    <section class="precios">
+        <h2>Planes y Precios</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Servicio</th>
+                    <th>Descripción</th>
+                    <th>Precio</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paseo básico</td>
+                    <td>30 minutos de paseo cerca de tu casa.</td>
+                    <td>$30.000 COP</td>
+                    <td><button class="btn" onclick="reservar('Paseo básico')">Reservar</button></td>
+                </tr>
+                <tr>
+                    <td>Baño</td>
+                    <td>Baño completo con productos especiales.</td>
+                    <td>$50.000 COP</td>
+                    <td><button class="btn" onclick="reservar('Baño')">Reservar</button></td>
+                </tr>
+                <tr>
+                    <td>Guardería</td>
+                    <td>Cuidado por 8 horas con juegos y comida.</td>
+                    <td>$70.000 COP</td>
+                    <td><button class="btn" onclick="reservar('Guardería')">Reservar</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="contacto">
+        <h2>Contáctanos</h2>
+        <button class="btn-large" onclick="contactar()">Enviar mensaje</button>
+    </section>
+
+    <script src="main.js"></script>
+</body>
+</html>
